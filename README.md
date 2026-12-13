@@ -1,6 +1,6 @@
 # Museum API
 
-Autor/a: Nombre Apellido · 2º DAW · DWES · Proyecto 1
+Autor: Alejandro Gudiña · 2º DAW · DWES · Proyecto 1
 
 # Tema
 
