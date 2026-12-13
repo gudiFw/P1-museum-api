@@ -1,0 +1,15 @@
+meta {
+  name: 06 GET museum exhibits 200
+  type: http
+  seq: 10
+}
+
+get {
+  url: http://localhost:8080/api/v1/museums/1/exhibits
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+}

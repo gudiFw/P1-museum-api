@@ -1,0 +1,15 @@
+meta {
+  name: 08b GET exhibit inexistente 404
+  type: http
+  seq: 16
+}
+
+get {
+  url: http://localhost:8080/api/v1/exhibits/999
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 404
+}

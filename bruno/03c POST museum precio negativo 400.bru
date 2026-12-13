@@ -1,0 +1,26 @@
+meta {
+  name: 03c POST museum precio negativo 400
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:8080/api/v1/museums
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Otro museo",
+    "city": "Madrid",
+    "ticketPrice": -5,
+    "type": "ART",
+    "openingDate": "1992-05-26",
+    "open": true
+  }
+}
+
+assert {
+  res.status: eq 400
+}

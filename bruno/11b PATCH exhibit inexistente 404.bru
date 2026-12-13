@@ -1,0 +1,21 @@
+meta {
+  name: 11b PATCH exhibit inexistente 404
+  type: http
+  seq: 27
+}
+
+patch {
+  url: http://localhost:8080/api/v1/exhibits/999
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "status": "IN_STORAGE"
+  }
+}
+
+assert {
+  res.status: eq 404
+}

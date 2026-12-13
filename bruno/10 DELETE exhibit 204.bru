@@ -1,0 +1,15 @@
+meta {
+  name: 10 DELETE exhibit 204
+  type: http
+  seq: 21
+}
+
+delete {
+  url: http://localhost:8080/api/v1/exhibits/11
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 204
+}

@@ -1,0 +1,15 @@
+meta {
+  name: 05 DELETE museum 204
+  type: http
+  seq: 23
+}
+
+delete {
+  url: http://localhost:8080/api/v1/museums/7
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 204
+}

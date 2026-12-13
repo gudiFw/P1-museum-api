@@ -1,0 +1,26 @@
+meta {
+  name: 04 PUT museum 200
+  type: http
+  seq: 7
+}
+
+put {
+  url: http://localhost:8080/api/v1/museums/7
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Museo Reina Sofia (editado)",
+    "city": "Madrid",
+    "ticketPrice": 10.0,
+    "type": "ART",
+    "openingDate": "1992-05-26",
+    "open": true
+  }
+}
+
+assert {
+  res.status: eq 200
+}

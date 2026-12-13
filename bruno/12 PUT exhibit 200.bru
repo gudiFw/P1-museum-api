@@ -1,0 +1,26 @@
+meta {
+  name: 12 PUT exhibit 200
+  type: http
+  seq: 28
+}
+
+put {
+  url: http://localhost:8080/api/v1/exhibits/2
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "El jardin de las delicias",
+    "category": "PAINTING",
+    "status": "ON_DISPLAY",
+    "year": 1503,
+    "insuranceValue": 900000000.0,
+    "museumId": 1
+  }
+}
+
+assert {
+  res.status: eq 200
+}

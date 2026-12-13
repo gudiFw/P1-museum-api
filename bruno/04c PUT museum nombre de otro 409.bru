@@ -1,0 +1,26 @@
+meta {
+  name: 04c PUT museum nombre de otro 409
+  type: http
+  seq: 9
+}
+
+put {
+  url: http://localhost:8080/api/v1/museums/7
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "CosmoCaixa",
+    "city": "Madrid",
+    "ticketPrice": 12.0,
+    "type": "ART",
+    "openingDate": "1992-05-26",
+    "open": true
+  }
+}
+
+assert {
+  res.status: eq 409
+}

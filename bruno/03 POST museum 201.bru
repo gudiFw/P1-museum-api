@@ -1,0 +1,27 @@
+meta {
+  name: 03 POST museum 201
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/api/v1/museums
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Museo Reina Sofia",
+    "city": "Madrid",
+    "ticketPrice": 12.0,
+    "type": "ART",
+    "openingDate": "1992-05-26",
+    "open": true
+  }
+}
+
+assert {
+  res.status: eq 201
+  res.headers.location: contains /api/v1/museums/
+}
