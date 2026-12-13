@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: museum-api
+
+server:
+  port: 8080
+  error:
+    include-message: always
